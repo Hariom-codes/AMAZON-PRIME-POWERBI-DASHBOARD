@@ -2,7 +2,7 @@
 
 An end-to-end analysis of the Amazon Prime catalogue: data cleaning and exploratory data analysis in Python (Pandas, Matplotlib, Seaborn), followed by an interactive Power BI dashboard. The analysis combines two datasets, **titles** (movie and show details, ratings, popularity) and **credits** (cast and crew).
 
-![Power BI dashboard]  "C:\Users\Hariom\Pictures\Screenshots\Amazon_Prime_PowerBI_Dashboard.png"
+![Power BI dashboard]  ["C:\Users\Hariom\Pictures\Screenshots\Amazon_Prime_PowerBI_Dashboard.png"](https://drive.google.com/file/d/1_6JepXHkuIvQt_YzT1A4xXXJABK8iCow/view?usp=drive_link)
 
 ---
 
